@@ -10,7 +10,8 @@ internal sealed class LinuxDesktopInstaller
     [
         "application/zip",
         "application/x-zip",
-        "application/x-zip-compressed"
+        "application/x-zip-compressed",
+        "multipart/x-zip"
     ];
 
     private readonly ConfigStore _configStore;

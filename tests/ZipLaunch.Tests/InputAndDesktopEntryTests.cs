@@ -59,7 +59,7 @@ public sealed class InputAndDesktopEntryTests
         var entry = DesktopEntryParser.GenerateDesktopEntry("/home/my user/.local/bin/ziplaunch");
 
         Assert.Contains("Exec=\"/home/my user/.local/bin/ziplaunch\" %U", entry);
-        Assert.Contains("MimeType=application/zip;application/x-zip;application/x-zip-compressed;", entry);
-        Assert.Contains("NoDisplay=true", entry);
+        Assert.Contains("MimeType=application/zip;application/x-zip;application/x-zip-compressed;multipart/x-zip;", entry);
+        Assert.Contains("NoDisplay=false", entry);
     }
 }

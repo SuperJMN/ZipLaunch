@@ -119,9 +119,9 @@ public static class DesktopEntryParser
             Icon=package-x-generic
             Terminal=false
             StartupNotify=false
-            NoDisplay=true
+            NoDisplay=false
             Categories=Utility;Archiving;
-            MimeType=application/zip;application/x-zip;application/x-zip-compressed;
+            MimeType=application/zip;application/x-zip;application/x-zip-compressed;multipart/x-zip;
             """;
     }
 
